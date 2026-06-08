@@ -1,0 +1,26 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*~
+.vscode/
+.idea/
+
+# Generated build/export folders
+build/
+dist/
+out/
+exports/
+tmp/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# CAD backups and lock files
+*.stl~
+*.dxf~
+*.step~
+~$*
+
+# Keep source docs, CAD, images, and branding assets tracked intentionally.
